@@ -6,6 +6,6 @@ describe("GET /api/health", () => {
     const response = await request(app).get("/api/health");
 
     expect(response.statusCode).toBe(200);
-    expect(response.body).toEqual({ status: "broken" });
+    expect(response.body).toEqual({ status: "ok" });
   });
 });
