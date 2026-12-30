@@ -1,13 +1,13 @@
-name: Lab 10 CI
+name: Lab10 CI
 
 on:
   push:
     paths:
-      - 'Lab 10/**'
+      - 'Lab10/**'
     branches: [master]
   pull_request:
     paths:
-      - 'Lab 10/**'
+      - 'Lab10/**'
     branches: [master]
 
 jobs:
@@ -16,7 +16,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: Lab 10
+        working-directory: Lab10
 
     steps:
       - uses: actions/checkout@v6
