@@ -4,11 +4,11 @@ on:
   push:
     paths:
       - 'Lab 10/**'
-    branches: [main]
+    branches: [master]
   pull_request:
     paths:
       - 'Lab 10/**'
-    branches: [main]
+    branches: [master]
 
 jobs:
   test:
